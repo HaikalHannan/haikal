@@ -177,7 +177,7 @@
                     <th>Issue Date</th>
                     <th>Expiry Date</th>
                     <th>Status</th>
-                    <th>Actions</th>
+                    <th>Details</th>
                 </tr>
             </thead>
             <tbody>
